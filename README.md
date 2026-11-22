@@ -33,3 +33,6 @@ First-Class Honours in Accounting & Finance (Cardiff Metropolitan University) ·
 ---
 
 [LinkedIn](https://www.linkedin.com/in/sudiptjethro)
+
+
+<img src="https://komarev.com/ghpvc/?username=SudiptJethro" width="1" height="1" alt="">
