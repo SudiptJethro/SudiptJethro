@@ -7,7 +7,7 @@ I run the finance function at a last-mile delivery company in Muscat, Oman, and 
 #### 📈 Quant research
 
 - **GCC equity factor research.** Fama-MacBeth regressions across 202 stocks on five Gulf exchanges. Quality was the strongest factor (Sharpe 1.03), and an investable multi-factor portfolio kept a net Sharpe of about 0.49 after transaction costs.
-- **Family Office Lab** *(in progress)*. A systematic multi-asset absolute-return fund I'm designing. The investment policy statement is written, and the GCC factor model will drive the equity sleeve.
+- **Options Quant Lab** *(in progress)*. Options-driven research for NQ and ES futures and 25 to 45 DTE options: Black-76 pricing and Greeks, volatility, dealer gamma and volume-profile signals, a nightly next-day trading plan, and a walk-forward backtester that tests every rule first.
 - **[Portfolio Risk & Multi-Asset Allocation Dashboard](https://github.com/SudiptJethro/Multi-Asset-Portfolio-Optimizer-and-Risk-Dashboard).** Portfolio metrics, VaR/CVaR, alpha/beta against the S&P 500, and correlation analysis in Streamlit. [Live demo](https://multi-asset-portfolio-optimizer-and-risk-dashboard-ihbd.streamlit.app)
 
 #### ⚙️ Systems in production
