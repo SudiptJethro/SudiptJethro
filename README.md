@@ -6,7 +6,7 @@ I run the finance function at a last-mile delivery company in Muscat, Oman, and 
 
 #### 📈 Quant research
 
-- **GCC equity factor research.** Fama-MacBeth regressions across 202 stocks on five Gulf exchanges. Quality was the strongest factor (Sharpe 1.03), and an investable multi-factor portfolio kept a net Sharpe of about 0.49 after transaction costs.
+- **GCC equity factor research.** Fama-MacBeth regressions across 167 stocks on five Gulf exchanges. Quality was the strongest factor (Sharpe 1.03), and an investable multi-factor portfolio kept a net Sharpe of about 0.49 after transaction costs.
 - **Options Quant Lab** *(in progress)*. Options-driven research for NQ and ES futures and 25 to 45 DTE options: Black-76 pricing and Greeks, volatility, dealer gamma and volume-profile signals, a nightly next-day trading plan, and a walk-forward backtester that tests every rule first.
 - **[Portfolio Risk & Multi-Asset Allocation Dashboard](https://github.com/SudiptJethro/Multi-Asset-Portfolio-Optimizer-and-Risk-Dashboard).** Portfolio metrics, VaR/CVaR, alpha/beta against the S&P 500, and correlation analysis in Streamlit. [Live demo](https://multi-asset-portfolio-optimizer-and-risk-dashboard-ihbd.streamlit.app)
 
@@ -14,7 +14,7 @@ I run the finance function at a last-mile delivery company in Muscat, Oman, and 
 
 - **Rider Ops** *(private repo)*. Two Google Apps Script systems that operations staff at a last-mile delivery company use every day. One takes riders from sign-up to their first live login, with a 10-stage pipeline, OCR checks on Omani ID cards and vehicle registrations, an event log and a funnel dashboard. The other imports the delivery partner's rider performance reports every hour. 250+ riders tracked and 140+ taken live across five cities, with unit tests running in CI.
 - **[Oman SME intelligence](https://github.com/SudiptJethro/oman-sme-intelligence)** *([live demo](https://sudiptjethro.github.io/oman-sme-intelligence/))*. Sourced and scored private Omani SMEs for a private investment client looking for ICV-aligned targets. These companies publish no accounts, so it estimates turnover from Tender Board procurement records, and it narrowed about 20,000 suppliers to a shortlist of about 130. Built in Python with Cloudflare D1 and Workers AI; ran from April to October 2026.
-- **[VC deal-flow pipeline](https://github.com/SudiptJethro/vc-deal-flow-pipeline)** *([live demo](https://sudiptjethro.github.io/vc-deal-flow-pipeline/dashboard/))*. A free, Tracxn-style tool I built to find early-stage Indian startups and their founders. It pulls from Hacker News, Product Hunt, news sites, accelerator portfolios and public search results, sorts companies by sector and ranks founders into tiers. Built in Python with Cloudflare Workers and D1.
+- **[VC deal-flow pipeline](https://github.com/SudiptJethro/vc-deal-flow-pipeline)** *([live demo](https://sudiptjethro.github.io/vc-deal-flow-pipeline/dashboard/))*. A free, self-hosted tool I built to find early-stage Indian startups and their founders. It pulls from Hacker News, Product Hunt, news sites, accelerator portfolios and public search results, sorts companies by sector and ranks founders into tiers. Built in Python with Cloudflare Workers and D1.
 
 <sub>Both live demos run on synthetic data.</sub>
 
