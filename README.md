@@ -28,7 +28,7 @@ Python · JavaScript / Google Apps Script · SQL · Streamlit · Flutter · Exce
 
 #### 🎓 Background
 
-First-Class Honours in Accounting & Finance (Cardiff Metropolitan University) · buy-side internship at Salim International · earlier coursework in computer science and maths
+First-Class Honours in Accounting & Finance (Cardiff Metropolitan University) · buy-side internship at an investment family office · earlier coursework in computer science and maths
 
 ---
 
